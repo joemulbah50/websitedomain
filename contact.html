@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Legacy Beauty Academy - Barnesville Band and Stop">
+    <title>Contact Us | Legacy Beauty Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Legacy Beauty Academy Logo">
+                <span class="logo-text">LBA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="register.html" id="registerLink">Register</a></li>
+                <li><a href="login.html" id="loginLink">Login</a></li>
+                <li class="auth-status" id="authStatus">
+                    <span>Hi, <strong id="userName"></strong></span>
+                    <a href="#" id="logoutBtn" class="btn btn-sm btn-outline">Logout</a>
+                </li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <div class="section-divider"></div>
+            <p>Get in touch to enroll, book services, or ask questions</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Legacy Beauty Academy</h3>
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <strong style="color:var(--gold);">Phone</strong>
+                        <p style="color:var(--text-muted);margin:0.2rem 0 0;"><a href="tel:0770220135" style="color:var(--text);text-decoration:none;">0770220135</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon">📍</div>
+                    <div>
+                        <strong style="color:var(--gold);">Location</strong>
+                        <p style="color:var(--text-muted);margin:0.2rem 0 0;">Barnesville Band and Stop</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon">👩‍🎨</div>
+                    <div>
+                        <strong style="color:var(--gold);">Founder</strong>
+                        <p style="color:var(--text-muted);margin:0.2rem 0 0;">Elizabeth Tengbeh</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon">⏰</div>
+                    <div>
+                        <strong style="color:var(--gold);">Hours</strong>
+                        <p style="color:var(--text-muted);margin:0.2rem 0 0;">Mon – Sat: 9:00 AM – 6:00 PM</p>
+                    </div>
+                </div>
+                <img src="images/logo.png" alt="LBA Logo" style="height:70px;margin-top:1.5rem;opacity:0.9;">
+            </div>
+
+            <form class="form-container" id="contactForm" onsubmit="event.preventDefault(); document.getElementById('contactMsg').style.display='block'; this.reset();">
+                <div id="contactMsg" class="form-success">Thank you! Your message has been noted. We will contact you soon.</div>
+                <div class="form-group">
+                    <label for="cName">Your Name *</label>
+                    <input type="text" id="cName" required maxlength="80" placeholder="Full name">
+                </div>
+                <div class="form-group">
+                    <label for="cEmail">Email *</label>
+                    <input type="email" id="cEmail" required maxlength="100" placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="cPhone">Phone</label>
+                    <input type="tel" id="cPhone" maxlength="20" placeholder="Phone number">
+                </div>
+                <div class="form-group">
+                    <label for="cSubject">Subject</label>
+                    <select id="cSubject">
+                        <option value="enrollment">Course Enrollment</option>
+                        <option value="booking">Service Booking</option>
+                        <option value="products">Product Inquiry</option>
+                        <option value="general">General Question</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="cMessage">Message *</label>
+                    <textarea id="cMessage" required maxlength="500" placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="LBA Logo">
+                <p>Legacy Beauty Academy — Professional Makeup Artistry Training & Luxury Beauty Services.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0770220135">📞 0770220135</a></li>
+                    <li><a href="#">📍 Barnesville Band and Stop</a></li>
+                    <li><a href="contact.html">Send Message</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Legacy Beauty Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

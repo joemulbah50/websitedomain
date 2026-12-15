@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Login - Legacy Beauty Academy">
+    <title>Student Login | Legacy Beauty Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Legacy Beauty Academy Logo">
+                <span class="logo-text">LBA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="register.html" id="registerLink">Register</a></li>
+                <li><a href="login.html" class="active" id="loginLink">Login</a></li>
+                <li class="auth-status" id="authStatus">
+                    <span>Hi, <strong id="userName"></strong></span>
+                    <a href="#" id="logoutBtn" class="btn btn-sm btn-outline">Logout</a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Student Login</h2>
+            <div class="section-divider"></div>
+            <p>Access your account to manage uploads and view exclusive content</p>
+        </div>
+
+        <form id="loginForm" class="form-container">
+            <div id="loginMessage" class="form-success"></div>
+
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <input type="email" id="loginEmail" required maxlength="100" placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" required placeholder="Your password" autocomplete="current-password">
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Login</button>
+
+            <p class="text-center mt-2" style="color:var(--text-muted);font-size:0.9rem;">
+                Don't have an account? <a href="register.html" style="color:var(--gold);">Register here</a>
+            </p>
+
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="LBA Logo">
+                <p>Legacy Beauty Academy — Professional Makeup Artistry Training & Luxury Beauty Services.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0770220135">📞 0770220135</a></li>
+                    <li><a href="#">📍 Barnesville Band and Stop</a></li>
+                    <li><a href="contact.html">Send Message</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Legacy Beauty Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

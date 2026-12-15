@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Legacy Beauty Academy - Professional Makeup Training & Services by Elizabeth Tengbeh">
+    <meta name="keywords" content="makeup academy, professional makeup, bridal makeup, beauty training, Liberia">
+    <title>Legacy Beauty Academy | Professional Makeup Artistry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Legacy Beauty Academy Logo">
+                <span class="logo-text">LBA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="register.html" id="registerLink">Register</a></li>
+                <li><a href="login.html" id="loginLink">Login</a></li>
+                <li class="auth-status" id="authStatus">
+                    <span>Hi, <strong id="userName"></strong></span>
+                    <a href="#" id="logoutBtn" class="btn btn-sm btn-outline">Logout</a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>LEGACY BEAUTY ACADEMY</h1>
+            <p class="tagline">Elevate Your Beauty Career with Expert Professional Makeup Training</p>
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary">Enroll Now</a>
+                <a href="services.html" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section">
+        <div class="section-title">
+            <h2>Welcome to Excellence</h2>
+            <div class="section-divider"></div>
+            <p>Where passion meets professionalism in the art of makeup</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="images/founder-profile.jpg" alt="Elizabeth Tengbeh - Founder & CEO">
+            </div>
+            <div class="about-content">
+                <h3>Elizabeth Tengbeh</h3>
+                <p class="role">Founder • CEO • Lead Instructor</p>
+                <p>Legacy Beauty Academy is a premier professional makeup training institution dedicated to elevating beauty careers through expert instruction in bridal, editorial, beauty, and special occasion makeup artistry.</p>
+                <p>Under the leadership of Elizabeth Tengbeh, students master industry techniques, build professional portfolios, and gain certification recognized for excellence and professionalism.</p>
+                <a href="about.html" class="btn btn-primary mt-2">Meet the Founder</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="section alt-bg">
+        <div class="section-title">
+            <h2>Signature Makeup Services</h2>
+            <div class="section-divider"></div>
+            <p>Professional techniques for every occasion</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="images/bridal-makeup.jpg" alt="Bridal Makeup">
+                <div class="card-body">
+                    <h3>Bridal Makeup</h3>
+                    <p>Romantic • Timeless • Elegant looks for your special day</p>
+                    <div class="price">From $150</div>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="images/makeup-session1.jpg" alt="Editorial Makeup">
+                <div class="card-body">
+                    <h3>Editorial Makeup</h3>
+                    <p>High-Fashion • Creative • Bold runway and photo looks</p>
+                    <div class="price">From $120</div>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="images/makeup-session2.jpg" alt="Glam Makeup">
+                <div class="card-body">
+                    <h3>Glam Evening Makeup</h3>
+                    <p>Glam • Sparkle • Evening Luxe for special events</p>
+                    <div class="price">From $100</div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <a href="services.html" class="btn btn-outline">View All Services</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="section-title">
+            <h2>Why Choose LBA</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="number">✓</div>
+                <div class="label">Certified Training Programs</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">✓</div>
+                <div class="label">Hands-On Masterclasses</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">✓</div>
+                <div class="label">Portfolio Development</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">✓</div>
+                <div class="label">Industry Best Practices</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" class="alt-bg" style="text-align:center;">
+        <h2 style="color:var(--gold);margin-bottom:1rem;">Ready to Start Your Beauty Journey?</h2>
+        <p style="color:var(--text-muted);margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto;">Join Legacy Beauty Academy today and transform your passion into a professional career.</p>
+        <a href="register.html" class="btn btn-primary">Register as Student</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="LBA Logo">
+                <p>Legacy Beauty Academy — Professional Makeup Artistry Training & Luxury Beauty Services.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0770220135">📞 0770220135</a></li>
+                    <li><a href="#">📍 Barnesville Band and Stop</a></li>
+                    <li><a href="contact.html">Send Message</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Legacy Beauty Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

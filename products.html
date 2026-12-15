@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Makeup Products and Kits available at Legacy Beauty Academy">
+    <title>Products & Kits | Legacy Beauty Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Legacy Beauty Academy Logo">
+                <span class="logo-text">LBA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="register.html" id="registerLink">Register</a></li>
+                <li><a href="login.html" id="loginLink">Login</a></li>
+                <li class="auth-status" id="authStatus">
+                    <span>Hi, <strong id="userName"></strong></span>
+                    <a href="#" id="logoutBtn" class="btn btn-sm btn-outline">Logout</a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Makeup Products & Kits</h2>
+            <div class="section-divider"></div>
+            <p>Professional-grade products and curated kits for students and clients</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Products rendered by JavaScript -->
+        </div>
+
+        <div class="text-center mt-3" style="max-width:600px;margin:2rem auto 0;">
+            <p style="color:var(--text-muted);font-size:0.9rem;">
+                Prices are in USD. Contact us to order products or inquire about student discounts.
+                All products are carefully selected for professional performance and skin safety.
+            </p>
+            <a href="contact.html" class="btn btn-primary mt-2">Inquire About Products</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="LBA Logo">
+                <p>Legacy Beauty Academy — Professional Makeup Artistry Training & Luxury Beauty Services.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0770220135">📞 0770220135</a></li>
+                    <li><a href="#">📍 Barnesville Band and Stop</a></li>
+                    <li><a href="contact.html">Send Message</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Legacy Beauty Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Makeup Gallery and Student Activities at Legacy Beauty Academy">
+    <title>Gallery & Activities | Legacy Beauty Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Legacy Beauty Academy Logo">
+                <span class="logo-text">LBA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="register.html" id="registerLink">Register</a></li>
+                <li><a href="login.html" id="loginLink">Login</a></li>
+                <li class="auth-status" id="authStatus">
+                    <span>Hi, <strong id="userName"></strong></span>
+                    <a href="#" id="logoutBtn" class="btn btn-sm btn-outline">Logout</a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Makeup Gallery</h2>
+            <div class="section-divider"></div>
+            <p>Showcase of professional work and student creations</p>
+        </div>
+
+        <!-- Featured Academy Photos -->
+        <h3 style="color:var(--gold);margin-bottom:1.5rem;text-align:center;">Academy Showcase</h3>
+        <div class="gallery-grid" style="margin-bottom:4rem;">
+            <div class="gallery-item">
+                <img src="images/makeup-session1.jpg" alt="Studio Makeup Session">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Studio Session</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">Professional Training</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/bridal-makeup.jpg" alt="Beach Bridal Makeup">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Bridal Beach Look</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">On-Location Bridal</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/makeup-session2.jpg" alt="Lip Application">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Precision Application</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">Glam Technique</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/founder-artist.jpg" alt="Makeup Artist Portrait">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Artist Portrait</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">Professional Branding</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/services-menu.jpg" alt="Makeup Styles">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Signature Styles</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">Service Menu</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/founder-instructor.jpg" alt="Lead Instructor">
+                <div class="overlay">
+                    <strong style="color:var(--gold);">Lead Instructor</strong>
+                    <p style="font-size:0.8rem;margin:0.3rem 0 0;">Elizabeth Tengbeh</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Student Uploads -->
+        <h3 style="color:var(--gold);margin-bottom:1.5rem;text-align:center;">Student & Community Uploads</h3>
+        <div class="gallery-grid" id="userGallery">
+            <!-- Dynamic content -->
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="section alt-bg">
+        <div class="section-title">
+            <h2>Upload Your Work</h2>
+            <div class="section-divider"></div>
+            <p>Share your makeup activities and photos with the academy community</p>
+        </div>
+
+        <div id="uploadRestricted" class="form-container" style="display:none;text-align:center;">
+            <p style="color:var(--text-muted);margin-bottom:1.5rem;">Please log in or register as a student to upload photos and activities.</p>
+            <a href="login.html" class="btn btn-primary">Login</a>
+            <a href="register.html" class="btn btn-outline" style="margin-left:0.8rem;">Register</a>
+        </div>
+
+        <form id="uploadForm" class="form-container">
+            <div id="uploadMessage" class="form-success"></div>
+
+            <div class="upload-area" id="uploadArea">
+                <span style="font-size:2.5rem;color:var(--gold);">📷</span>
+                <p style="color:var(--text);margin:0.5rem 0;">Click or drag photo here</p>
+                <p style="color:var(--text-muted);font-size:0.85rem;">JPG, PNG up to 5MB</p>
+                <input type="file" id="photoUpload" accept="image/*" style="display:none;">
+            </div>
+            <div id="uploadPreview"></div>
+
+            <div class="form-group">
+                <label for="photoTitle">Photo Title *</label>
+                <input type="text" id="photoTitle" required maxlength="80" placeholder="e.g. Soft Glam Bridal Look">
+            </div>
+            <div class="form-group">
+                <label for="photoCategory">Category</label>
+                <select id="photoCategory">
+                    <option value="Bridal">Bridal</option>
+                    <option value="Editorial">Editorial</option>
+                    <option value="Everyday">Natural Everyday</option>
+                    <option value="Evening">Glam Evening</option>
+                    <option value="Traditional">Traditional African</option>
+                    <option value="Creative">Creative / Halloween</option>
+                    <option value="Training">Training Activity</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="photoDesc">Description (optional)</label>
+                <textarea id="photoDesc" maxlength="300" placeholder="Brief description of the look or activity..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Upload Photo</button>
+        </form>
+    </section>
+
+    <!-- Recent Activities -->
+    <section class="section">
+        <div class="section-title">
+            <h2>Recent Activities</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="form-container" style="max-width:600px;">
+            <div id="activitiesList">
+                <!-- Dynamic -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="LBA Logo">
+                <p>Legacy Beauty Academy — Professional Makeup Artistry Training & Luxury Beauty Services.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0770220135">📞 0770220135</a></li>
+                    <li><a href="#">📍 Barnesville Band and Stop</a></li>
+                    <li><a href="contact.html">Send Message</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Legacy Beauty Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
